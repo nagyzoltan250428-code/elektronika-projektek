@@ -12,3 +12,7 @@ A line-following car designed in Tinkercad as a school project.
 ## Files
 
 - line-follower.ino: the code
+- 
+## Circuit
+
+![Circuit](circuit.png)
