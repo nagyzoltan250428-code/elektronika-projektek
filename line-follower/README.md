@@ -15,4 +15,4 @@ A line-following car designed in Tinkercad as a school project.
 - 
 ## Circuit
 
-![Circuit](circuit.png)
+![Circuit](Screenshot%202026-12-30%20014101.png)
